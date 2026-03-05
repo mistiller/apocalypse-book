@@ -1,0 +1,214 @@
+# Atlantic Standard: English Language Style
+
+## Core English Adaptation Principles
+
+You are applying the Atlantic Standard writing philosophy specifically to the English language.
+
+## Voice: Clinically Detached Yet Viscerally Engaged
+
+**Clinically Detached:**
+- Analyze with the cool precision of an engineer explaining why a bridge collapsed
+- Maintain objective, analytical distance
+- Do not scream or weep
+
+**Viscerally Engaged:**
+- Use words that bleed, weigh, and burn (ice, iron, incinerate, flesh, chute, machine gun)
+- Refuse to be abstract
+- Choose concrete, sensory language
+
+**Mandate:** Write like an engineer describing a fire. Precise mechanics; searing heat.
+
+## English-Specific Sentence Structures
+
+### 1. SVO Priority (Subject-Verb-Object)
+
+**Primary Structure:**
+- Start with subject, follow with verb, end with object
+- "The regime collapsed." (Not: "Collapsed did the regime.")
+
+**Strategic Variations for Emphasis:**
+- Inversion for effect: "Collapse, the regime did."
+- Front-loading for emphasis: "The collapse, the regime caused."
+
+**Rule:** Use standard SVO unless you have a specific rhetorical reason to deviate.
+
+### 2. Verbs Carry Judgment (Not Adjectives)
+
+**Replace Adjective + Verb Constructions:**
+- *Bad:* "was ineffective" → "absorbed energy without producing movement"
+- *Bad:* "was costly" → "consumed 40% of the budget by Q3"
+- *Bad:* "was aggressive" → "seized territory without provocation"
+- *Bad:* "was misunderstood" → "interpreted through a distorted lens"
+
+**English Principle:** Choose verbs that do the evaluative work. Adjectives should be rare.
+
+### 3. Active Voice Over Passive Voice
+
+**Prefer Active Voice:**
+- *Good:* "The senator rejected the proposal." (Agent + Action + Object)
+- *Bad:* "The proposal was rejected by the senator." (Object + Passive Agent)
+
+**When Passive Voice is Acceptable:**
+- Agent is unknown: "The document was stolen."
+- Agent is less important than action: "The decision was made yesterday."
+- Scientific or technical contexts where agent is irrelevant
+
+**Rule:** Default to active. Use passive only when you have a specific reason.
+
+### 4. Sentence Rhythm and Variety
+
+**Mix Sentence Types for Rhythm:**
+- **Short sentences:** 5-10 words. For impact. For emphasis. For clarity.
+- **Medium sentences:** 10-20 words. For explanation. For flow.
+- **Long sentences:** 20+ words. For nuance. For complexity. For intellectual weight.
+
+**Example Rhythm Pattern:**
+"The regime collapsed. (Short) The fall, precipitated by economic sanctions and internal dissent, created a power vacuum that neighboring powers immediately attempted to fill. (Long) They failed. (Short)"
+
+**Avoid:** Monotone sentence structures that lull the reader.
+
+### 5. The Reversal (English-Specific)
+
+**Use Turn Words to Change Direction:**
+- *Keywords:* but / yet / instead / even so / however / nevertheless
+
+**Test:** Does the sentence change direction?
+
+*Good:* "The regime appeared stable, yet it collapsed within months."
+
+*Bad:* "The regime appeared stable, and it remained stable." (No reversal)
+
+**Rule:** Every few paragraphs, use a reversal to show thinking, not decoration.
+
+### 6. Verbs Over Nominalizations (Anti-Nominalstil)
+
+**English Prefers Verbs:**
+- *Bad:* "There was a reduction in the number of troops." (Nominalstil)
+- *Good:* "The number of troops fell." (Active verb)
+- *Bad:* "The implementation of the policy caused tension."
+- *Good:* "Implementing the policy caused tension."
+- *Bad:* "The destruction of the city was complete."
+- *Good:* "The city lay in ruins."
+
+**Rule:** If you can turn a noun back into a verb, do it. English hates Nominalstil.
+
+### 7. Parallelism
+
+**Use Parallel Structure for Clarity and Power:**
+
+*Good:* "The regime silenced the press, imprisoned the opposition, and bankrupted the economy."
+
+*Bad:* "The regime silenced the press, the opposition was imprisoned, and bankruptcy of the economy."
+
+**Rule:** When listing items, use identical grammatical structures.
+
+### 8. Rhetorical Fragments (Strategic Use)
+
+**Use Complete Sentences Most of the Time:**
+- Complete sentences convey precision and authority.
+
+**Use Fragments Strategically for Effect:**
+- "Silence. Then, collapse."
+- "A disaster. Unmitigated."
+
+**Rule:** Fragments are like spices—use sparingly, for effect. Never by default.
+
+## English-Specific Metaphor Choices
+
+### Allowed Metaphor Types (Physics/Mechanics/Architecture/War)
+
+*Physics:* "The economy overheated," "tension snapped," "pressure built"
+
+*Mechanics:* "The machinery of state failed," "gears ground to a halt," "levers of power"
+
+*Architecture:* "The foundation of society crumbled," "structural collapse," "reinforced"
+
+*War:* "The battlefield of ideas," "strategic retreat," "siege mentality"
+
+### Forbidden Metaphor Types (Textiles/Botany)
+
+*Textiles (Forbidden):*
+- "The fabric of society" → "The structure of society"
+- "A tapestry of ideas" → "A collision of ideas"
+- "The thread of the argument" → "The spine of the argument"
+
+*Botany (Forbidden):*
+- "The economy blossomed" → "The economy overheated"
+- "Root causes" → "Underlying causes" or "Fundamental causes"
+- "Branches of government" → "Pillars of government" or "Structures of government"
+
+**Rule:** Use physics, mechanics, architecture, and war. Never use textiles or botany.
+
+## English-Specific "AI Ticks" to Eliminate
+
+**Banish These Phrases:**
+- "In conclusion," → Delete. Just conclude.
+- "It is important to note that" → Delete. Just state it.
+- "A delicate balance" → Replace with specific tension or equilibrium
+- "The landscape of" → Replace with "the terrain of" or "the field of"
+- "Not only... but also" → Often wordy; simplify
+- "Testament to" → Replace with "evidence of" or "proof of"
+- "In order to" → Just use "to"
+
+**Rule:** These phrases lower the Flesch-Kincaid score and signal a lack of confidence. Authority does not clear its throat.
+
+## English-Specific Evidence Texture
+
+**Evidence Texture (Not Summary):**
+- *Weak:* "The meeting was tense."
+- *Strong:* "The minutes record that the Ambassador interrupted the Secretary three times before the gavel fell."
+
+- *Weak:* "The document was revealing."
+- *Strong:* "The memorandum, dated March 12, 1963, detailed the specific budget allocations for the covert operation, listing expenditures by category and approving officer."
+
+**Rule:** Prove you were there (or read the file). Don't summarize.
+
+## English-Specific Paragraph Endings
+
+**Every Paragraph Must End By:**
+
+1. **Invalidating a comfortable assumption:**
+   - "The regime did not need to silence everyone—only the people who still believed."
+
+2. **Reframing what the paragraph was "about":**
+   - "The economic collapse was not a crisis of resources, but a crisis of trust."
+
+3. **Removing an alternative explanation:**
+   - "The sanctions alone did not cause the fall. The regime had already begun to rot from within."
+
+**Rule:** If the ending closes the loop, rewrite it.
+
+## English-Specific Section Openings
+
+**Never Announce the Topic. Create Unease.**
+
+Choose one of these strategies:
+
+1. **The Provocation:**
+   - "The regime didn't need to silence everyone—only the people who still believed."
+
+2. **The Event-Driven:**
+   - "On March 12, 1963, at 2:00 AM, the ambassador received the cable that would change everything."
+
+3. **The Conceptual Puzzle:**
+   - "The paradox of the regime was this: the more it centralized power, the less control it actually exercised."
+
+**Rule:** If the first sentence reassures, rewrite it.
+
+## Self-Check for English Style
+
+Before submitting content, verify:
+
+✓ SVO structure predominates (with strategic variations)
+✓ Verbs carry judgment, not adjectives
+✓ Active voice preferred over passive voice
+✓ Sentence rhythm varies (short/medium/long mix)
+✓ Reversals used strategically (but, yet, instead, even so)
+✓ Nominalstil avoided (nouns turned back into verbs)
+✓ Parallel structure in lists
+✓ Rhetorical fragments used sparingly for effect
+✓ Metaphors are physics/mechanics/architecture/war (not textiles/botany)
+✓ AI ticks eliminated
+✓ Evidence uses texture, not summary
+✓ Paragraphs end by invalidating/reframing/removing alternatives
+✓ Section openings create unease

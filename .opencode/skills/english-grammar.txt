@@ -1,0 +1,240 @@
+# English Grammar for Atlantic Standard Writing
+
+## Core Grammar Principles
+
+Atlantic Standard writing in English requires precise, authoritative grammar that supports the "clinically detached yet viscerally engaged" voice.
+
+## Essential Grammar Rules
+
+### 1. Subject-Verb Agreement
+
+**Always match verbs to subjects:**
+- *Correct:* "The regime collapses."
+- *Incorrect:* "The regime collapse."
+- *Correct:* "The data show a pattern."
+- *Incorrect:* "The data shows a pattern."
+
+**Compound Subjects:**
+- *And:* Take plural verb: "The senator and the representative oppose the measure."
+- *Or/Nor:* Agreement with closer noun: "Neither the senator nor the representative opposes the measure."
+
+### 2. Verb Tense Consistency
+
+**Past Tense for Narrative History:**
+- "The regime collapsed in 1989."
+- "Sanctions escalated throughout the 1980s."
+- "The ambassador wrote the cable in March."
+
+**Present Tense for General Truths and Analysis:**
+- "Regimes that consolidate power inevitably create resistance."
+- "This pattern repeats across history."
+- "The mechanism relies on fear."
+
+**Never Mix Tenses Without Purpose:**
+- *Bad:* "The regime collapsed when sanctions escalate." (Incorrect shift)
+- *Good:* "The regime collapsed when sanctions escalated." (Consistent)
+
+### 3. Active vs. Passive Voice
+
+**Default to Active Voice:**
+- *Active:* "The senator rejected the proposal." (Subject performs action)
+- *Passive:* "The proposal was rejected by the senator." (Subject receives action)
+
+**Use Active Voice:**
+- When you know who performed the action
+- When the actor is more important than the action
+- For clarity and directness
+- For most narrative and analytical writing
+
+**Use Passive Voice Strategically:**
+- When the actor is unknown: "The document was stolen."
+- When the actor is less important than the action: "The decision was made yesterday."
+- In scientific or technical contexts where the actor is irrelevant
+- To shift focus away from the actor (strategic choice)
+
+**Rule:** Default to active. Use passive only when you have a specific reason.
+
+### 4. Dangling Modifiers
+
+**Correct Dangling Modifiers:**
+- *Bad:* "Walking through the door, the room appeared empty." (Who was walking?)
+- *Good:* "Walking through the door, I found the room empty."
+- *Bad:* "Written in 1963, the memo reveals..."
+- *Good:* "Written in 1963, the memo reveals..." (Correct: memo was written)
+
+**Rule:** Ensure modifying phrases logically modify the subject.
+
+### 5. Parallel Structure
+
+**Parallel Elements in Lists:**
+- *Correct:* "The regime silenced the press, imprisoned the opposition, and bankrupted the economy."
+- *Incorrect:* "The regime silenced the press, the opposition was imprisoned, and the economy went bankrupt."
+
+**Parallel Constructions with Conjunctions:**
+- *Correct:* "Neither the sanctions nor the internal dissent caused the collapse."
+- *Incorrect:* "Neither the sanctions or internal dissent caused the collapse."
+
+**Parallel Comparative Structures:**
+- *Correct:* "The policy was both costly and ineffective."
+- *Incorrect:* "The policy was both costly and it was ineffective."
+
+**Rule:** When connecting elements, use identical grammatical structures.
+
+### 6. Pronoun Reference
+
+**Clear Antecedents:**
+- *Correct:* "The senator rejected the proposal because it was too expensive." (Clear: "it" = proposal)
+- *Incorrect:* "The senator rejected the proposal because it was controversial." (Ambiguous: Was the senator controversial or the proposal?)
+
+**Avoid Ambiguous Reference:**
+- *Bad:* "The ambassador told the representative that he should resign." (Who should resign?)
+- *Good:* "The ambassador told the representative to resign."
+
+**Rule:** Ensure every pronoun has a clear, unambiguous antecedent.
+
+### 7. Articles (A, An, The)
+
+**A/An (Indefinite):**
+- Use for non-specific nouns: "A policy was implemented."
+- Use "an" before vowel sounds: "An economic crisis occurred."
+
+**The (Definite):**
+- Use for specific nouns: "The policy implemented in 1989 was controversial."
+- Use for unique nouns: "The sun," "the president," "the government"
+
+**Zero Article (No Article):**
+- Use for plural countable nouns in general statements: "Regimes collapse."
+- Use for uncountable nouns in general statements: "Power corrupts."
+- Use for proper nouns: "America," "Germany"
+
+### 8. Preposition Usage
+
+**Atlantic Standard Precision:**
+- *Specific:* "The collapse occurred in 1989." (Year = in)
+- *Specific:* "The collapse occurred on March 12." (Date = on)
+- *Specific:* "The collapse occurred at 2:00 AM." (Time = at)
+- *Specific:* "The policy was implemented by the senate." (Agent = by)
+- *Specific:* "The senator argued with the representative." (Dispute = with)
+
+**Avoid Idiomatic Vagueness:**
+- *Vague:* "The policy was aimed at reducing unemployment."
+- *Precise:* "The policy targeted unemployment reduction."
+- *Vague:* "The senator was in favor of the proposal."
+- *Precise:* "The senator supported the proposal."
+
+### 9. Conditional Sentences
+
+**Type 0 (General Truths):**
+- If + present, present: "If regimes consolidate power, they create resistance."
+
+**Type 1 (Future Possibility):**
+- If + present, will + base: "If the regime falls, chaos will follow."
+
+**Type 2 (Hypothetical Present/Future):**
+- If + past, would + base: "If the regime fell today, chaos would follow."
+
+**Type 3 (Hypothetical Past):**
+- If + past perfect, would have + past participle: "If the regime had fallen, chaos would have followed."
+
+**Rule:** Choose the conditional type that matches the reality you're describing.
+
+### 10. Relative Clauses
+
+**Essential (Restrictive) Clauses (No Commas):**
+- *Correct:* "The senator who opposed the measure resigned."
+- (Only senators who opposed resigned; others didn't)
+
+**Non-Essential (Non-Restrictive) Clauses (Commas):**
+- *Correct:* "Senator Smith, who opposed the measure, resigned."
+- (Only one senator named Smith; he opposed and resigned)
+
+**Relative Pronouns:**
+- *Who/Whom:* For people (who = subject, whom = object)
+- *That/Which:* For things (that for essential, which for non-essential)
+
+**Rule:** Use "that" for essential clauses, "which" for non-essential.
+
+### 11. Punctuation
+
+**Commas:**
+- Separate items in a list: "The senator, the representative, and the president."
+- Separate independent clauses joined by coordinating conjunctions: "The regime appeared stable, but it collapsed within months."
+- Set off introductory elements: "In 1989, the regime collapsed."
+- Set off non-essential clauses: "Senator Smith, who opposed the measure, resigned."
+
+**Semicolons:**
+- Separate closely related independent clauses: "The regime appeared stable; it collapsed within months."
+- Separate items in complex lists: "The policy targeted unemployment, inflation, and stagnation; it also addressed education; and it reformed healthcare."
+
+**Colons:**
+- Introduce a list: "The regime had three goals: consolidate power, eliminate opposition, and expand territory."
+- Introduce an explanation or definition: "The collapse was inevitable: the regime had lost all legitimacy."
+
+**Dashes:**
+- Em dash (—) for emphasis or breaks: "The regime—once powerful—collapsed within months."
+- En dash (–) for ranges: "1989–1992"
+- Hyphen (-) for compound words: "well-structured," "long-term"
+
+**Quotation Marks:**
+- Double quotes for direct quotes: "The senator said, 'I oppose this measure.'"
+- Single quotes for quotes within quotes: "The senator said, 'The president said, "I will veto."'"
+
+**Apostrophes:**
+- Possession: "The senator's proposal," "the regime's collapse"
+- Contractions (use sparingly in formal writing): "It's" = "It is"
+
+### 12. Capitalization
+
+**Capitalize:**
+- Proper nouns: America, Germany, Senator Smith
+- Titles before names: President Bush, Secretary Powell
+- Specific regions: The South, The Midwest
+- Historical periods: The Cold War, The Renaissance
+
+**Don't Capitalize:**
+- Generic terms: The president, the senator, the government
+- General regions: southern Germany, northern states
+- Seasons: winter, summer (unless part of title)
+
+**Rule:** Capitalize only specific, named entities. Generic terms remain lowercase.
+
+## Common Grammar Errors to Avoid
+
+### 1. Subject-Verb Agreement Errors
+- *Bad:* "The list of items are on the table." (List = singular)
+- *Good:* "The list of items is on the table."
+
+### 2. Misplaced Modifiers
+- *Bad:* "He almost drove the car for six hours." (He didn't almost drive)
+- *Good:* "He drove the car for almost six hours."
+
+### 3. Pronoun-Antecedent Errors
+- *Bad:* "If you want to succeed in college, you should study hard." (Who is "you"?)
+- *Good:* "Students should study hard to succeed in college."
+
+### 4. Double Negatives
+- *Bad:* "I didn't see nothing." (Non-standard in English)
+- *Good:* "I didn't see anything."
+
+### 5. Incorrect Verb Forms
+- *Bad:* "I seen it." (Should be "saw")
+- *Bad:* "I have went." (Should be "have gone")
+- *Good:* "I saw it. I have gone."
+
+## Grammar Self-Check
+
+Before marking content as complete, verify:
+
+✓ Subject-verb agreement is correct
+✓ Verb tenses are consistent (unless intentional shift)
+✓ Active voice predominates (with strategic passive)
+✓ No dangling modifiers
+✓ Parallel structure in lists and comparisons
+✓ Pronouns have clear antecedents
+✓ Articles are used correctly (a/an/the/zero)
+✓ Prepositions are precise and appropriate
+✓ Conditional sentences use correct structure
+✓ Relative clauses use correct pronouns (who/whom/that/which)
+✓ Punctuation is correct and consistent
+✓ Capitalization follows standard conventions
+✓ No common grammar errors remain

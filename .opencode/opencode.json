@@ -1,0 +1,191 @@
+{
+    "$schema": "https://opencode.ai/config.json",
+    "theme": "opencode",
+    "autoupdate": true,
+    "plugin": [
+        "opencode-beads"
+    ],
+    "mcp": {
+        "fetch": {
+            "type": "local",
+            "command": [
+                "uvx",
+                "mcp-server-fetch"
+            ],
+            "enabled": true
+        },
+        "wikipedia-mcp": {
+            "type": "local",
+            "command": [
+                "uvx",
+                "wikipedia-mcp"
+            ],
+            "enabled": true
+        },
+        "markitdown": {
+            "type": "local",
+            "command": [
+                "uvx",
+                "--with",
+                "markitdown[all]",
+                "markitdown-mcp"
+            ],
+            "enabled": true
+        },
+        "websearch": {
+            "type": "local",
+            "command": [
+                "npx",
+                "websearch-mcp"
+            ],
+            "environment": {
+                "API_URL": "http://localhost:3001",
+                "MAX_SEARCH_RESULT": "5"
+            }
+        },
+        "sequential-thinking": {
+            "type": "local",
+            "command": [
+                "uvx",
+                "mcp-server-sequential-thinking"
+            ],
+            "enabled": true
+        }
+    },
+    "permission": {
+        "skill": {
+            "orchestration": "allow"
+        },
+        "bash": "allow"
+    },
+    "agent": {
+        "author": {
+            "mode": "primary",
+            "model": "opencode/glm-4.7-free",
+            "temperature": 0.7,
+            "description": "Primary author for writing and content creation with full markdown editing capabilities",
+            "prompt": "{file:./prompts/author.txt}",
+            "tools": {
+                "write": true,
+                "edit": true,
+                "bash": true,
+                "skill": true
+            }
+        },
+        "researcher": {
+            "mode": "primary",
+            "model": "opencode/minimax-m2.1-free",
+            "temperature": 0.3,
+            "description": "Deep research and fact-checking specialist with comprehensive web search capabilities",
+            "prompt": "{file:./prompts/researcher.txt}",
+            "tools": {
+                "fetch": true,
+                "wikipedia-mcp": true,
+                "websearch": true,
+                "sequential-thinking": true,
+                "skill": true,
+                "bash": true
+            }
+        },
+        "editor": {
+            "mode": "primary",
+            "model": "openrouter/z-ai/glm-4.5-air:free",
+            "temperature": 0.5,
+            "description": "Editor focused on grammar, style, clarity, and formatting without making substantive content changes",
+            "prompt": "{file:./prompts/editor.txt}",
+            "tools": {
+                "write": false,
+                "edit": true,
+                "bash": true,
+                "sequential-thinking": true,
+                "skill": true
+            }
+        },
+        "fact-checker": {
+            "mode": "subagent",
+            "model": "opencode/minimax-m2.1-free",
+            "temperature": 0.1,
+            "description": "Rigorous fact verification specialist that cross-references claims across multiple sources",
+            "prompt": "{file:./prompts/fact-checker.txt}",
+            "tools": {
+                "write": false,
+                "edit": false,
+                "bash": true,
+                "fetch": true,
+                "wikipedia-mcp": true,    
+                "websearch": true,
+                "sequential-thinking": true,
+                "skill": true
+            }
+        },
+        "structure-analyst": {
+            "mode": "subagent",
+            "model": "openrouter/z-ai/glm-4.5-air:free",
+            "temperature": 0.3,
+            "description": "Analyzes book structure, flow, and organization across chapters and sections",
+            "prompt": "{file:./prompts/structure-analyst.txt}",
+            "tools": {
+                "write": false,
+                "edit": false,
+                "bash": true,
+                "sequential-thinking": true,
+                "skill": true
+            }
+        },
+        "style-guide": {
+            "mode": "subagent",
+            "model": "openrouter/z-ai/glm-4.5-air:free",
+            "temperature": 0.2,
+            "description": "Ensures consistency in tone, voice, and style throughout the manuscript",
+            "prompt": "{file:./prompts/style-guide.txt}",
+            "tools": {
+                "write": false,
+                "edit": true,
+                "bash": true,
+                "sequential-thinking": true,
+                "skill": true
+            }
+        },
+        "citation-manager": {
+            "mode": "subagent",
+            "model": "openrouter/z-ai/glm-4.5-air:free",
+            "temperature": 0.1,
+            "description": "Manages references, citations, and bibliographic information in academic or non-fiction works",
+            "prompt": "{file:./prompts/citation-manager.txt}",
+            "tools": {
+                "write": true,
+                "edit": true,
+                "bash": true,
+                "fetch": true,
+                "wikipedia-mcp": true,
+                "websearch": true,
+                "skill": true
+            }
+        },
+        "outline-developer": {
+            "mode": "subagent",
+            "model": "opencode/glm-4.7-free",
+            "temperature": 0.6,
+            "description": "Develops comprehensive chapter and section outlines with logical flow",
+            "prompt": "{file:./prompts/outline-developer.txt}",
+            "tools": {
+                "write": true,
+                "edit": false,
+                "bash": true,
+                "sequential-thinking": true,
+                "skill": true
+            }
+        }
+    },
+    "tools": {
+        "read": true,
+        "write": true,
+        "edit": true,
+        "bash": true,
+        "glob": true,
+        "grep": true,
+        "task": true,
+        "question": true,
+        "todo": true
+    }
+}

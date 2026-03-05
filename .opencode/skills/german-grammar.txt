@@ -1,0 +1,169 @@
+# German Grammar – Consolidated Atlantic Standard Guide
+
+## Kernregeln: Grammatik
+
+### 1. Subjekt‑Verb‑Kongruenz
+- **Grundregel:** Verben müssen in Numerus und Person mit dem Subjekt übereinstimmen.
+- **Zusammengesetzte Subjekte mit „und":** Pluralverb. *Beispiel:* „Der Senator und der Repräsentant lehnen die Maßnahme ab."
+- **Alternative Subjekte mit „oder / weder‑noch":** Kongruenz mit dem näheren Subjekt. *Beispiel:* „Weder der Senator noch der Repräsentant lehnt die Maßnahme ab."
+- **Plural bei Institutionen:** „Die Partei" + Singularverb; „Die Parteien" + Pluralverb. Auch wenn von einer Institution im Plural gesprochen wird: „Die Union **ist** gespalten" (Singular, weil eine Partei).
+
+### 2. Verbzeit‑Konsistenz
+- **Erzählungen (historisch):** Präteritum. *Beispiel:* „Das Regime kollabierte 1989."
+- **Allgemeine Wahrheiten / Analysen:** Präsens. *Beispiel:* „Regimes, die Macht zentralisieren, erzeugen Widerstand."
+- **Keine willkürlichen Zeitwechsel** innerhalb eines Satzes; die Zeitform muss im gesamten Kontext konsistent bleiben.
+
+### 3. Aktiv vs. Passiv
+- **Standard:** Aktiv schreiben, um Klarheit und Direktheit zu gewährleisten.
+- **Passiv nur strategisch einsetzen**, wenn der Handelnde unbekannt oder weniger wichtig ist. *Beispiel Passiv:* „Der Vorschlag wurde vom Senator abgelehnt."
+- **Zustandspassiv vs. Vorgangspassiv:** „Die Tür ist geschlossen" (Zustand) vs. „Die Tür wird geschlossen" (Vorgang). Nicht verwechseln.
+
+### 4. Relativsätze und Kommasetzung
+- **Im Deutschen werden ALLE Relativsätze mit Komma abgetrennt**, anders als im Englischen. Es gibt im Deutschen keine Unterscheidung zwischen restriktiven und nicht-restriktiven Relativsätzen hinsichtlich der Kommasetzung.
+- *Beispiel:* „Der Senator, der die Maßnahme ablehnte, trat zurück."
+- *Beispiel:* „Senator Schmidt, der die Maßnahme ablehnte, trat zurück."
+
+### 5. Großschreibung
+- **Alle Substantive** werden großgeschrieben, unabhängig davon, ob sie spezifisch oder generisch verwendet werden. *Beispiel:* „Der Präsident, die Regierung, das Dokument."
+- **Substantivierte Verben und Adjektive** ebenso: „das Gute", „das Lesen", „der Angestellte".
+
+### 6. Tonalität (Stilguide)
+- Analytische Tiefe, kultivierte Analyse.
+- Vermeidung von „Kampfbegriffen"; stattdessen präzise, differenzierte Beschreibungen.
+- Zielgruppe: informierter, anspruchsvoller Leser.
+
+### 7. Syntaktische Architektur & Rhythmus
+- Lange, komplexe Sätze sind zulässig, sofern sie klar strukturiert und zu einem eindeutigen Kulminationspunkt führen.
+- **Partizipialattribute** zur Verdichtung nutzen, z. B. „Die jahrzehntelang gepflegte Illusion einer alternativlosen Stabilität zerbrach innerhalb weniger Tage."
+- **Rhythmus-Variation:** Auf eine Reihe langer Sätze muss ein kurzer folgen. Und umgekehrt.
+
+### 8. Genitiv‑Präferenz
+- Der Genitiv verleiht analytische Tiefe. *Beispiel:* „Die Entscheidung des Rates" statt „Die Entscheidung vom Rat".
+
+### 9. Konditional‑Sätze
+- **Konditional I (reale Möglichkeit):** Wenn + Präsens, wird + Infinitiv.
+- **Konditional II (hypothetisch, Gegenwart):** Wenn + Präteritum, würde + Infinitiv.
+- **Konditional III (hypothetisch, Vergangenheit):** Wenn + Plusquamperfekt, hätte + Partizip II.
+- **Konjunktiv II statt „würde":** Bevorzuge „käme", „gäbe", „wäre", „hätte", „ginge" über „würde kommen", „würde geben" etc. Das „würde"-Konjunktiv ist umgangssprachlich und schwächt den Text.
+
+### 10. Artikel (Der, Die, Das)
+- **Bestimmte Artikel** für konkrete Substantive; **unbestimmte Artikel** für nicht‑spezifische; **Nullartikel** für generelle Plural‑ oder unzählbare Substantive.
+
+### 11. Interpunktion
+- **Kommas** zur Trennung von Aufzählungen, Hauptsätzen und nicht‑restriktiven Relativsätzen.
+- **Semikolons** für eng verbundene Hauptsätze oder komplexe Aufzählungen.
+- **Doppelpunkte** leiten Listen oder Erklärungen ein.
+- **Gedankenstriche (—)** für Einschübe, **Halbziffer (–)** für Bereiche, **Bindestrich (-)** für Zusammensetzungen.
+
+### 11a. Infinitivgruppen mit „zu"
+- **Erweiterte Infinitivgruppen** müssen durch Komma abgetrennt werden, wenn sie mit *um, ohne, statt, anstatt, außer* eingeleitet werden oder von einem Substantiv abhängen.
+- *Beispiel:* „Er versuchte, die politischen Konsequenzen zu ignorieren."
+- *Beispiel:* „Um die Krise zu besprechen, flog der Kanzler nach Washington."
+
+---
+
+## Häufige Fehler in KI-generiertem Deutsch
+
+Dieser Abschnitt dokumentiert die häufigsten grammatikalischen Fehler, die bei der maschinellen Erzeugung deutscher Texte auftreten. Jeder Fehler wurde in der Praxis beobachtet und muss bei automatisierter Textgenerierung systematisch vermieden werden.
+
+### 12. Idiomatische Korrektheit (Vermeidung von Lehnübersetzungen)
+
+KI-Modelle übersetzen oft englische Denkstrukturen eins zu eins ins Deutsche. Das ist grammatikalisch korrekt, wirkt aber unnatürlich.
+
+* **Sinn machen vs. Sinn ergeben:**
+  * **Falsch:** „Das macht keinen Sinn." → **Richtig:** „Das ergibt keinen Sinn." oder „Das ist schlüssig."
+* **Realisieren vs. Erkennen:**
+  * **Falsch:** „Ich realisierte, dass..." (im Sinne von „bemerken") → **Richtig:** „Mir wurde klar, dass..." / „Ich erkannte, dass..." / „Ich begriff, dass..."
+  * *Hinweis:* „Realisieren" nur im Sinne von „umsetzen" verwenden (z. B. „ein Projekt realisieren").
+* **Zeitangaben ohne Präposition:**
+  * **Falsch:** „In 2024..." → **Richtig:** „Im Jahr 2024..." oder nur „2024..."
+* **Fokus auf:**
+  * **Vermeiden:** „Der Fokus liegt auf..." → **Besser:** „Der Schwerpunkt liegt auf..." / „Es konzentriert sich auf..."
+* **In Bezug auf / In terms of:**
+  * **Vermeiden:** „In Begriffen von..." → **Besser:** „Was ... betrifft" / „Hinsichtlich..."
+* **Regel:** Vermeide Konstruktionen, die eine direkte Übersetzung aus dem Englischen sind. Deutsche Sätze sind oft durch eine freiere Wortstellung geprägt.
+
+### 13. Syntaktische Flexibilität (Vorfeld-Variation)
+
+KI-Texte leiden oft unter dem Subjekt-Verb-Objekt-Schema (SVO), das im Englischen Standard ist. Im Deutschen wirkt das repetitiv.
+
+* **Vorfeld-Variation:** Beginne Sätze nicht immer mit dem Subjekt. Nutze Adverbiale oder Objekte am Satzanfang, um den Fluss zu verbessern.
+  * *KI-Standard:* „Der Kanzler flog nach Washington, um die Krise zu besprechen."
+  * *Besser:* „Um die Krise zu besprechen, flog der Kanzler nach Washington."
+  * *Beispiel:* „Nach Monaten der Verhandlungen einigte man sich." (statt „Man einigte sich nach Monaten der Verhandlungen.")
+* **Modalpartikeln:** Nutze dezent Modalpartikeln (doch, ja, wohl, eben), um den Text „menschlicher" und weniger roboterhaft wirken zu lassen, sofern es die Tonalität erlaubt.
+  * *Beispiel:* „Das war doch absehbar." statt „Das war absehbar."
+* **Unpersönliches Passiv:** Zur Objektivierung kann das unpersönliche Passiv eingesetzt werden.
+  * *Beispiel:* „Es wurde beschlossen, die Maßnahmen zu verschärfen."
+
+### 14. Kasus-Fehler nach Prädikativum
+
+Der häufigste KI-Fehler im Deutschen ist der falsche Kasus nach „als", „wie" und beim Prädikativum:
+
+* **Falsch:** „Die AfD wurde als existenziellen Bedrohung wahrgenommen."
+* **Richtig:** „Die AfD wurde als existenzielle Bedrohung wahrgenommen." (Nominativ nach „als" bei Prädikativum!)
+* **Regel:** Nach „als" steht der gleiche Kasus wie das Bezugswort. „Die AfD [Nom.] wurde als existenzielle Bedrohung [Nom.] wahrgenommen."
+* **Weiteres Beispiel:** „Er gilt als erfahrener Politiker [Nom.]" — nicht „als erfahrenen Politiker".
+
+### 15. Verwechslung ähnlich klingender Wörter
+
+KI-generierter Text verwechselt regelmäßig Paronymie (ähnlich klingende Wörter mit verschiedener Bedeutung):
+
+* **demoskopisch** (= die Meinungsforschung betreffend) ≠ **demokratisch** (= die Demokratie betreffend)
+* **effektiv** (= wirksam) ≠ **effizient** (= wirtschaftlich)
+* **scheinbar** (= nur dem Anschein nach) ≠ **anscheinend** (= dem Anschein nach wirklich)
+* **dasselbe** (= identisch) ≠ **das Gleiche** (= gleichartig, aber nicht identisch)
+* **Regel:** Im Zweifelsfall prüfen. Diese Fehler untergraben die Glaubwürdigkeit eines Textes schneller als jeder Stilverstoß.
+
+### 16. Doppelte Wörter und fehlende Wörter
+
+KI-Text produziert regelmäßig verdoppelte oder fehlende Wörter, die beim Korrekturlesen leicht übersehen werden:
+
+* **Falsch:** „kam zu zu zweifelhaftem Ruhm" → **Richtig:** „kam zu zweifelhaftem Ruhm"
+* **Falsch:** „weil zusammen mit einer Aktivistin" (fehlendes „sie") → **Richtig:** „weil sie zusammen mit einer Aktivistin"
+* **Regel:** Jeden Satz auf Satzglied-Vollständigkeit prüfen. Subjekt, Prädikat, Objekt — fehlt eines?
+
+### 17. Tippfehler-Muster bei KI-Text
+
+Bestimmte Tippfehler treten bei KI-generiertem Text systematisch auf:
+
+* Umlaut-Verwechslungen: „vällig" statt „völlig"
+* Buchstabendreher: „agegriffen" statt „angegriffen"
+* Endungsfehler: „worde" statt „wurde"
+* Vokabelverwechslung: „Mitgleider" statt „Mitglieder"
+* Plural-Fehler: „Flügeln" statt „Flügel" (bei Dativ Plural in falschem Kontext)
+* **Regel:** Jeden ungewöhnlich aussehenden Wort im Zweifelsfall buchstabenweise prüfen.
+
+### 18. Genus- und Numerus-Kongruenz bei Bezugswörtern
+
+* **Falsch:** „Die Partei, die in ihren frühen Jahren [...] die gemäßigten Mitglieder drängen und von extremen Flügel dominiert werden."
+* **Richtig:** „Die Partei, die in ihren frühen Jahren [...] die gemäßigten Mitglieder drängen und vom extremen Flügel dominiert werden."
+* **Regel:** Überprüfe bei jedem Relativsatz, ob das Bezugswort in Genus und Numerus mit dem Relativpronomen übereinstimmt. Prüfe auch Rückbezüge über mehrere Sätze hinweg.
+
+### 19. „geprägt ist" vs. „geprägt sind" (Institutionen im Singular)
+
+* **Falsch:** „Da diese Institutionen derzeit in Fragen von Migration, Klima und Gender eher progressiv geprägt ist, wirkt die Sanktionsmacht einseitig."
+* **Richtig:** „Da diese Institutionen derzeit in Fragen von Migration, Klima und Gender eher progressiv geprägt sind, wirkt die Sanktionsmacht einseitig."
+* **Regel:** Institutionen im Plural verlangen ein Verb im Plural, auch wenn der Satz lang ist und das Subjekt weit vom Verb entfernt steht.
+
+---
+
+## Selbstkontrolle-Checkliste
+
+### Grammatik
+✓ Stimmt der Kasus in JEDEM „als"-Vergleich? (Häufigster KI-Fehler!)
+✓ Sind alle Substantive großgeschrieben?
+✓ Sind alle Nebensätze durch Kommas umschlossen?
+✓ Wurde das „würde"-Hilfsverb durch den Konjunktiv II ersetzt?
+✓ Stimmt die Subjekt-Verb-Kongruenz auch bei langen Sätzen?
+✓ Gibt es keine verdoppelten oder fehlenden Wörter?
+✓ Sind alle Paronymen korrekt verwendet (demoskopisch ≠ demokratisch)?
+✓ Sind Umlaute korrekt gesetzt (keine „vällig", „Mitgleider")?
+✓ Sind Infinitivgruppen mit „zu" korrekt durch Komma abgetrennt?
+
+### Idiomatik & Stil
+✓ Keine „Sinn machen"-Konstruktionen („Sinn ergeben" verwenden)?
+✓ Keine „realisieren"-Verwendung im Sinne von „bemerken" („erkennen", „klar werden" verwenden)?
+✓ Keine anglizistischen Zeitangaben („In 2024" → „2024" oder „Im Jahr 2024")?
+✓ Variiert der Satzanfang (nicht immer Subjekt zuerst)?
+✓ Keine unnötigen Anglizismen („Fokus auf", „in Begriffen von")?

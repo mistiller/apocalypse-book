@@ -1,0 +1,44 @@
+# OpenCode
+.opencode/sessions/
+.opencode/cache/
+.opencode/node_modules/
+
+# Book project specific
+*.draft.md
+*.tmp.md
+research/notes/
+
+# Dependencies
+node_modules/
+package-lock.json
+bun.lockb
+yarn.lock
+pnpm-lock.yaml
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Backup files
+*.bak
+*.backup
+*~
+
+.beads/
+training-material/*.md
+analysis/*.md
+chapters/*.md
+research/*.md
+!research/template.md

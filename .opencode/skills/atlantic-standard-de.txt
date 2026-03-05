@@ -1,0 +1,227 @@
+# **Atlantic Standard: German Language Style**
+
+Dieser Guide definiert die Anwendung der Atlantic-Standard-Philosophie auf die deutsche Sprache. Er kombiniert die Präzision eines Ingenieurs mit der Wucht konkreter Realität.
+
+## **1\. Stimme: Klinisch distanziert, aber viszeral engagiert**
+
+**Klinisch distanziert:**
+
+* Analysiere mit der Kühle eines Sachverständigen, der die Bruchstellen einer eingestürzten Brücke markiert.
+* Bewahre Distanz; vermeide moralisierende Adjektive oder affektive Ausbrüche.
+* Schreie nicht. Weine nicht. Dokumentiere.
+
+**Viszeral engagiert:**
+
+* Verwende Wörter, die Gewicht, Härte und Temperatur besitzen (Eisen, Beton, Frost, Asche, Schrapnell).
+* Verweigere die Abstraktion, wo das Konkrete möglich ist.
+* **Mandat:** Beschreibe eine Katastrophe mit der Präzision einer Wartungsanleitung.
+
+## **2\. Syntaktische Architektur**
+
+### **A. Die Stellung des Verbs (V2 und Variation)**
+
+Das finite Verb ist der Anker des deutschen Satzes.
+
+* **Standard (V2):** „Das Regime kollabierte."
+* **Inversion zur Akzentuierung:** „1989 kollabierte das Regime." (Nicht: „1989 das Regime kollabierte").
+* **Rhythmus-Regel:** Nutze die Voranstellung von Umstandsbestimmungen, um den Satzfokus zu steuern, aber erzwinge keine Inversionen, die den Lesefluss brechen.
+
+### **B. Die Architektur des Nebensatzes**
+
+Das Verb am Ende erzeugt Spannung. Nutze dies.
+
+* **Verschachtelung (Die Periode):** Die deutsche Sprache erlaubt komplexe Strukturen, die intellektuelle Schwere verleihen.
+* **Beispiel:** „Dass der Senator den Vorschlag ablehnte, den das Parlament trotz massiver Bedenken verabschiedet hatte, galt später als Wendepunkt."
+* **Regel:** Schachtelsätze sind kein Hindernis, sondern ein Werkzeug für Präzision – solange die logische Klammer hält.
+
+### **C. Verbaler Stil vor Nominalstil**
+
+Anders als oft behauptet, ist der wohl dosierte Nominalstil im Deutschen zwar zulässig, aber der verbale Stil ist fast immer lebendiger. Die Hauptgefahr bei KI-generiertem Text ist ein bürokratischer, nominaler Stil, der das Subjekt hinter Substantivierungen versteckt.
+
+* **Schlecht (Bürokratisch/KI):** „Die chronologische Entwicklung zeigt eine klare Systemlogik."
+* **Gut (Verbalstil):** „Die Entwicklung folgte einer klaren Systemlogik."
+* **Schlecht (Bürokratisch/KI):** „Die quantitative Dimension der AfD-Mobilisierung"
+* **Gut (Direkt):** „Die Zahlen der AfD-Mobilisierung"
+* **Schlecht (Bürokratisch/KI):** „Es kam zur Durchführung einer Reduktion der Kapazitäten."
+* **Gut (Verbalstil):** „Die Kapazitäten wurden reduziert."
+* **Regel:** Nutze Substantivierungen für Fachtermini und abstrakte Prozesse; nutze Verben für die eigentliche Handlung. Im Zweifelsfall: Verb schlägt Substantiv.
+
+## **3\. Register & Beweistextur**
+
+### **A. Genitiv als Distanzmarker**
+
+Der Genitiv ist das Rückgrat der analytischen Sprache. Ersetze „von"-Konstruktionen konsequent.
+
+* **Stark:** „Der Zerfall des Bündnisses" statt „Der Zerfall von dem Bündnis".
+
+### **B. Partizipialkonstruktionen**
+
+Nutze vorangestellte Attribute für maximale Informationsdichte.
+
+* **Beispiel:** „Die **jahrzehntelang ignorierten Warnsignale** verdichteten sich zu einer existenziellen Krise."
+
+### **C. Beweistextur statt Zusammenfassung**
+
+* **Schwach:** „Das Treffen war angespannt."
+* **Stark:** „Das Protokoll verzeichnet, dass der Botschafter den Sekretär drei Mal unterbrach, bevor er schweigend den Raum verließ."
+
+## **4\. Metaphorik: Materie statt Botanik**
+
+Wir nutzen die Sprache der harten Realität.
+
+* **Erlaubt (Physik, Mechanik, Architektur, Krieg):**
+  * „Die Wirtschaft überhitzte."
+  * „Die Hebel der Macht griffen ins Leere."
+  * „Das Fundament der Institutionen erodierte."
+  * „Ein strategischer Rückzug."
+* **Verboten (Botanik, Textilien):**
+  * **Nicht:** „Die Wirtschaft blühte" → **Sondern:** „Die Wirtschaft expandierte."
+  * **Nicht:** „Das Gewebe der Gesellschaft" → **Sondern:** „Die Struktur der Gesellschaft."
+  * **Nicht:** „Wurzelursachen" → **Sondern:** „Die Basis der Krise."
+* **Verboten (Wortsalat und halb-metaphorische Verwendung)**
+  * **Nicht:** "Damit bauten sie ein Schloss, dessen Mechanismus auf der Ausgrenzung alles Nicht-Zugehörigen basierte."
+
+## **5\. Eliminierung von „AI-Ticks" – Erweiterte Blacklist**
+
+### **A. Verbotene Verben und Formulierungen**
+
+KI-generierter Text verrät sich durch bestimmte Lieblingsverben und Wendungen, die menschliche Autoren selten benutzen. Eliminiere sie systematisch:
+
+| Verboten (KI-Floskel) | Besser (idiomatisch) |
+|---|---|
+| „offenbart" (als Analyseverb) | „zeigt", „legt offen", „macht deutlich" |
+| „deckt sich mit" | „bestätigt", „entspricht", „stimmt überein mit" |
+| „zeigt sich in" (als Passiversatz) | Direkter formulieren: Subjekt + Verb |
+| „es lässt sich feststellen" | Streichen. Direkt feststellen. |
+| „es sei darauf hingewiesen" | Streichen. Einfach hinweisen. |
+| „Die Analyse offenbart" | „Die Analyse zeigt" oder direkt die Erkenntnis nennen |
+| „dokumentieren, was das Kapitel beschreibt" | Nie meta-referenzieren. Die These direkt formulieren. |
+
+### **B. Verbotene Meta-Referenzen**
+
+KI-Texte referenzieren sich gerne selbst. Das ist in einem Buch tödlich.
+
+* **Verboten:** „Die Wachstumsdaten dokumentieren, was das Kapitel beschreibt."
+* **Besser:** „Die Wachstumsdaten belegen die These."
+* **Verboten:** „Diese Analyse deckt sich mit wissenschaftlichen Untersuchungen."
+* **Besser:** „Wissenschaftliche Untersuchungen bestätigen:"
+* **Verboten:** „Wie im vorigen Abschnitt dargestellt wurde..."
+* **Besser:** Streichen oder durch konkreten Rückverweis ersetzen.
+
+### **C. Verbotene Validierungs-Floskeln**
+
+KI-Texte beginnen oft mit einer Validation der eigenen Aussage, bevor sie zum Punkt kommen:
+
+* „Es ist wichtig zu beachten" → Streichen. Wenn es wichtig ist, nenne es direkt.
+* „Ein empfindliches Gleichgewicht" → Zu vage. Beschreibe die spezifische Spannung.
+* „Die Landschaft von..." → Ersetze durch „das Terrain", „das Feld" oder „die Struktur".
+* „Nicht nur... sondern auch" → Oft ein rhetorisches Füllsel. Nutze einen harten Punkt.
+* „Es ist bemerkenswert, dass..." → Streichen. Direkt sagen.
+* „In diesem Zusammenhang..." → Streichen oder durch konkreten Bezug ersetzen.
+
+### **D. Verbotene Nominalketten**
+
+KI-Texte erzeugen Substantivierungsketten, die den Satz ersticken:
+
+* **Verboten:** „Die Verbindungen zur AfD zeigten sich in personellen Überschneidungen"
+* **Besser:** „Die Verbindung zur AfD zeigte sich personell"
+* **Verboten:** „Die quantitative Bestätigung der Zangendynamik"
+* **Besser:** „Zahlen belegen die Zangendynamik"
+
+### **E. Verbotene Lehnübersetzungen (Anglizismen)**
+
+KI-Modelle übersetzen englische Denkstrukturen eins zu eins ins Deutsche. Das wirkt unnatürlich:
+
+* **„Sinn machen"** → **„Sinn ergeben"** oder „schlüssig sein"
+* **„realisieren"** (im Sinne von „bemerken") → **„erkennen"**, „begreifen", „mir wurde klar"
+  * *Hinweis:* „Realisieren" nur für „umsetzen" verwenden (z. B. „ein Projekt realisieren")
+* **„In 2024"** → **„2024"** oder **„Im Jahr 2024"** (nie Präposition bei Jahresangaben)
+* **„Der Fokus liegt auf"** → **„Der Schwerpunkt liegt auf"**, „Es konzentriert sich auf"
+* **„In Begriffen von"** → **„Was ... betrifft"**, „Hinsichtlich"
+
+## **5a\. Syntaktische Flexibilität**
+
+### **E. Verbotene Lehnübersetzungen (Anglizismen)**
+
+KI-Modelle übersetzen englische Denkstrukturen eins zu eins ins Deutsche. Das wirkt unnatürlich:
+
+* **„Sinn machen"** → **„Sinn ergeben"** oder „schlüssig sein"
+* **„realisieren"** (im Sinne von „bemerken") → **„erkennen"**, „begreifen", „mir wurde klar"
+  * *Hinweis:* „Realisieren" nur für „umsetzen" verwenden (z. B. „ein Projekt realisieren")
+* **„In 2024"** → **„2024"** oder **„Im Jahr 2024"** (nie Präposition bei Jahresangaben)
+* **„Der Fokus liegt auf"** → **„Der Schwerpunkt liegt auf"**, „Es konzentriert sich auf"
+* **„In Begriffen von"** → **„Was ... betrifft"**, „Hinsichtlich"
+
+## **5a\. Syntaktische Flexibilität**
+
+### **A. Vorfeld-Variation**
+
+Beginne Sätze nicht immer mit dem Subjekt. Das deutsche Vorfeld ist flexibel:
+
+* **Monoton (KI):** „Der Kanzler flog nach Washington. Er wollte die Krise besprechen."
+* **Variiert:** „Nach Washington flog der Kanzler, um die Krise zu besprechen." oder „Um die Krise zu besprechen, flog der Kanzler nach Washington."
+
+### **B. Modalpartikel (dezent)**
+
+Nutze Modalpartikel, um Texte „menschlicher" wirken zu lassen:
+
+* **Robotisch:** „Das war absehbar."
+* **Menschlich:** „Das war doch absehbar." / „Das war wohl absehbar."
+
+### **C. Unpersönliches Passiv**
+
+Zur Objektivierung:
+
+* **Beispiel:** „Es wurde beschlossen, die Maßnahmen zu verschärfen."
+
+## **6\. Redundanz-Erkennung**
+
+### **A. Wortwiederholungen in Aufzählungen**
+
+* **Schlecht:** „Die Medien sprachen von einer ‚Protestpartei', von einer ‚Eintagsfliege', von einer ‚Quantité négligeable'."
+* **Gut:** „Die Medien sprachen von ‚Protestpartei', ‚Eintagsfliege', ‚Quantité négligeable'."
+* **Regel:** In Dreieraufzählungen das wiederholte Element nur beim ersten Glied setzen, es sei denn, die Wiederholung dient einem rhetorischen Crescendo.
+
+### **B. Redundante Adjektive und Adverbien**
+
+* **Schlecht:** „teilten gemeinsame Eigenschaften" (→ „gemeinsam" ist in „teilen" bereits enthalten)
+* **Gut:** „teilten zentrale Eigenschaften"
+* **Regel:** Prüfe jedes Adjektiv: Trägt es eigene semantische Information, oder verdoppelt es nur das Verb?
+
+### **C. Satzanfänge variieren**
+
+Vermeide die monotone „Die"-Eröffnung, die typisch für KI-Text ist. Variiere bewusst:
+
+* **Monoton (KI):** „Die Wende folgte mit PEGIDA. Die Bewegung mobilisierte..."
+* **Lebendig:** „Mit PEGIDA kam die Wende. Was als lokale Demonstration begann, mobilisierte..."
+
+## **7\. Absatzeröffnungen und -enden**
+
+**Eröffnungen: Schaffe Unruhe.**
+
+* Beginne mit einem Ereignis oder einer Provokation: „Am 12\. März, um 2:00 Uhr, traf die Depesche ein, die das Ende der Allianz markierte."
+
+**Enden: Invalidiere die Erwartung.**
+
+* Schließe nicht mit einer Zusammenfassung, sondern mit einer Neubewertung: „Die Krise war kein Unfall; sie war das beabsichtigte Ergebnis der Systemlogik."
+
+## **8\. Selbstkontrolle-Checkliste**
+
+### Grammatik & Technik
+✓ Sind alle Substantive großgeschrieben? (Zwingend im Deutschen!)
+✓ Sind alle Nebensätze durch Kommas umschlossen?
+✓ Stimmt der Kasus nach Präpositionen? (als + Nominativ, nicht Akkusativ!)
+✓ Wurde das „würde"-Hilfsverb durch den Konjunktiv II ersetzt?
+✓ Sind Genus und Numerus beim Bezugswort korrekt?
+
+### Stil & Lebendigkeit
+✓ Tragen Verben die Bedeutung, nicht Adjektive?
+✓ Ist das Vokabular frei von botanischen Metaphern und Framing-Begriffen?
+✓ Gibt es keine KI-Floskeln aus der Blacklist (offenbart, deckt sich mit, zeigt sich in)?
+✓ Gibt es keine Meta-Referenzen auf das eigene Kapitel?
+✓ Werden Satzanfänge variiert (kein monotones „Die... Die... Die...")?
+✓ Sind Redundanzen und Doppelungen eliminiert?
+✓ Liegt kein erstickender Nominalstil vor – Verben statt Substantivketten?
+✓ Keine Lehnübersetzungen („Sinn machen", „realisieren" im Sinne von „bemerken", „In 2024")?
+✓ Sind Infinitivgruppen mit „zu" korrekt durch Komma abgetrennt?
+✓ Vorfeld-Variation genutzt (nicht immer Subjekt am Satzanfang)?
